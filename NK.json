@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy",
+  "description": "🇮🇩 Movie Repository",
+  "iconUrl": "https://i.ibb.co.com/Sw4JBNP9/20261125-161902.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/plugins.json"
+  ]
+}
