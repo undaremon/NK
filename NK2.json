@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 2",
+  "description": "🇮🇩 Movie Repository2",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/Sw4JBNP9/20261125-161902.png",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
+  ]
+}
